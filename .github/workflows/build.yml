@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.8.0'
-      - run: unzip "otherbloom (2).zip" -d mod
+      - run: unzip otherbloom-5.zip -d mod
       - run: gradle build
         working-directory: mod
       - uses: actions/upload-artifact@v4
